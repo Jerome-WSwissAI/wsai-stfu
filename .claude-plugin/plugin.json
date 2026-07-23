@@ -1,0 +1,8 @@
+{
+  "name": "wsai-stfu",
+  "version": "0.1.0",
+  "description": "Understand before building. Measures how much of a vague request has actually been understood, and separates what needs more searching from what needs asking.",
+  "author": { "name": "WSAI / Whytcard" },
+  "license": "MIT",
+  "keywords": ["wsai", "discovery", "measurement", "requirements"]
+}
